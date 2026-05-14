@@ -2,13 +2,13 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 const stats = [
-  { val: '2.4M+', label: '분석된 게이머' },
-  { val: '47개',  label: '지원 게임' },
-  { val: '98.2%', label: '분석 정확도' },
-  { val: '0.8s',  label: '평균 분석 시간' },
+  { val: '0', label: '분석된 게이머' },
+  { val: '1',  label: '지원 게임' },
+  { val: '0%', label: '분석 정확도' },
+  { val: '30s',  label: '평균 분석 시간' },
 ];
 
-const platforms = ['🎮 PC', '🎯 Console', '📱 Mobile'];
+const platforms = ['🎮 PC'];
 
 export default function Hero() {
   const navigate = useNavigate();
@@ -94,7 +94,7 @@ export default function Hero() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && handleSearch()}
-            placeholder="소환사명#태그 (예: 투 메#KR1)"
+            placeholder="소환사명#태그"
             style={{
               flex: 1, height: 66, padding: '0 20px',
               background: 'var(--surface)',

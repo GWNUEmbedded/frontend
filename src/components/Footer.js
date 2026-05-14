@@ -27,7 +27,7 @@ export default function Footer() {
             </span>
           </div>
           <p style={{ color: '#444768', fontSize: 13 }}>
-            © 2025 GamerType. All rights reserved.
+            © 2026 GamerType. All rights reserved.
           </p>
         </div>
 

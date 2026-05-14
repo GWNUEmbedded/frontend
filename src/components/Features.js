@@ -2,9 +2,9 @@ import React from 'react';
 
 const features = [
   { icon: '🔌', title: '공식 API 연동',    desc: 'Riot, Steam, Blizzard 등 공식 API를 통해 검증된 실제 플레이 데이터를 분석합니다.', color: '#00e5ff' },
-  { icon: '🧠', title: 'AI 딥러닝 분석',   desc: '100만+ 게임 데이터로 훈련된 AI가 플레이 패턴을 다차원으로 분석합니다.',           color: '#8c33ff' },
-  { icon: '📊', title: '실시간 대시보드',  desc: '매 게임마다 유형 변화를 추적하고 성장 곡선을 시각화해서 보여줍니다.',             color: '#1aff99' },
-  { icon: '🏆', title: '맞춤 성장 가이드', desc: '유형별 약점과 강점을 파악하고 랭크업에 최적화된 전략을 추천합니다.',              color: '#ffd91a' },
+  { icon: '🧠', title: 'AI 딥러닝 분석(예정)',   desc: '100만+ 게임 데이터로 훈련된 AI가 플레이 패턴을 다차원으로 분석합니다.',           color: '#8c33ff' },
+  { icon: '📊', title: '실시간 대시보드(예정)',  desc: '매 게임마다 유형 변화를 추적하고 성장 곡선을 시각화해서 보여줍니다.',             color: '#1aff99' },
+  { icon: '🏆', title: '맞춤 성장 가이드(예정)', desc: '유형별 약점과 강점을 파악하고 랭크업에 최적화된 전략을 추천합니다.',              color: '#ffd91a' },
 ];
 
 export default function Features() {
